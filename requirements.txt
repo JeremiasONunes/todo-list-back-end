@@ -1,0 +1,18 @@
+# Versões fixadas: todas foram instaladas e testadas juntas. Sem versão fixa, uma
+# instalação nova pode trazer uma versão maior de alguma biblioteca e quebrar o
+# projeto numa máquina e não na outra.
+
+fastapi==0.141.1
+uvicorn[standard]==0.52.4
+sqlalchemy==2.0.52
+psycopg[binary]==3.3.6         # driver do PostgreSQL
+pydantic[email]==2.13.5
+python-dotenv==1.2.3
+bcrypt==5.0.0                  # hash de senha
+PyJWT==2.15.1                  # tokens de autenticação
+pandas==3.0.6                  # análise de dados da página Analytics (instala o numpy junto)
+requests==2.34.2               # usado por cliente_teste.py
+httpx==0.28.1                  # cliente HTTP: a API usa para falar com o Resend
+
+# Somente para desenvolvimento e testes
+pytest==9.1.1
