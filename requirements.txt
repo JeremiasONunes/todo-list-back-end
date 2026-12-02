@@ -5,7 +5,7 @@
 fastapi==0.141.1
 uvicorn[standard]==0.52.4
 sqlalchemy==2.0.52
-psycopg[binary]==3.3.6         # driver do PostgreSQL
+psycopg2-binary==2.9.10        # driver do PostgreSQL
 pydantic[email]==2.13.5
 python-dotenv==1.2.3
 bcrypt==5.0.0                  # hash de senha
